@@ -37,6 +37,14 @@
       "computedHash": "d64c2b7a497aff8b48e4e70432e274267cc201be67c3be8e2852f506d02f68de",
       "sourceRef": "v0.3.1",
       "sourceCommit": "8afc2c6ef4e0ec2ea8e4ba024d0b884ea930b926"
+    },
+    "gha-security-review": {
+      "source": "getsentry/skills",
+      "sourceType": "github",
+      "sourceRef": "f57ada2d0b640406ea7e25b11d636c530e77c58b",
+      "skillPath": "skills/gha-security-review/SKILL.md",
+      "computedHash": "b75c6c43ff99c82b3cf44519bd30723917de97064f225e392ecfd6fdcd7455bd",
+      "phase": 2
     }
   }
 }
