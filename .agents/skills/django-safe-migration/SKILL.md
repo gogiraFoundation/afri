@@ -16,11 +16,11 @@ Read the active host's project instruction file (for example, `AGENTS.md` or
 
 | Key | Default | Notes |
 |---|---|---|
-| **Django version** | unknown | Affects `db_default` availability — only Django 5.0+ supports it |
+| **Django version** | Django (Afri backend) | Affects `db_default` availability — only Django 5.0+ supports it |
 | **Deploy strategy** | rolling deploy | Rolling deploy is the most restrictive; blue/green or maintenance-window deploys allow more operations |
 | **Runtime guard** | none | If a guard is configured (e.g. `django-pg-zero-downtime-migrations`), operations it blocks are **Errors**; uncovered operations are **Warnings** |
-| **Migration command** | `python manage.py sqlmigrate` | e.g. `make sqlmigrate` or `docker compose run web python manage.py sqlmigrate` |
-| **Docs / wiki URL** | none | If set, append `#<anchor>` links when flagging issues in review output |
+| **Migration command** | `python manage.py sqlmigrate <app> <migration>` (Cloud Run deploy path) | e.g. `make sqlmigrate` or `docker compose run web python manage.py sqlmigrate` |
+| **Docs / wiki URL** | `<DOCS_URL_PLACEHOLDER>` | If set, append `#<anchor>` links when flagging issues in review output |
 
 To configure this skill for your project, add a section like this to the active
 host's project instruction file:
