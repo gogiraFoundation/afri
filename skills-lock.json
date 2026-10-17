@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "skills": {
+    "insecure-defaults": {
+      "source": "trailofbits/skills",
+      "sourceType": "github",
+      "sourceRef": "5c99c03fb8a9ea568432ecbcba5d86e9f4ac2bf0",
+      "skillPath": "plugins/insecure-defaults (Cursor-adapted)",
+      "computedHash": "95be3143a37606122dcaade8289e4984e45dd22d59d4bd567c10446f8cb85b08"
+    },
+    "django-access-review": {
+      "source": "getsentry/skills",
+      "sourceType": "github",
+      "skillPath": "skills/django-access-review/SKILL.md",
+      "computedHash": "0b0891f6335b84bd557e92022db197ed7d948406e2389ed6d09fd2f45b695a03",
+      "sourceRef": "f57ada2d0b640406ea7e25b11d636c530e77c58b"
+    },
+    "django-safe-migration": {
+      "source": "vintasoftware/django-ai-plugins",
+      "sourceType": "github",
+      "skillPath": "skills/django-safe-migration/SKILL.md",
+      "computedHash": "565a359f9d64cb5c9ea626c942afdae3c743143297d1eb4070bd9b5099212170",
+      "sourceRef": "b8af2688d994747666e6a793d441365807d6772f"
+    },
+    "docker-compose-patterns": {
+      "source": "docker/skills",
+      "sourceType": "github",
+      "skillPath": "skills/docker-compose-patterns/SKILL.md",
+      "computedHash": "b43f4d71a18159de5868e0f1a352f0dd091bb81fe3ad29b24d79cffce6adfc4c",
+      "sourceRef": "v0.3.1",
+      "sourceCommit": "8afc2c6ef4e0ec2ea8e4ba024d0b884ea930b926"
+    },
+    "docker-destructive-guardrails": {
+      "source": "docker/skills",
+      "sourceType": "github",
+      "skillPath": "skills/docker-destructive-guardrails/SKILL.md",
+      "computedHash": "d64c2b7a497aff8b48e4e70432e274267cc201be67c3be8e2852f506d02f68de",
+      "sourceRef": "v0.3.1",
+      "sourceCommit": "8afc2c6ef4e0ec2ea8e4ba024d0b884ea930b926"
+    }
+  }
+}
