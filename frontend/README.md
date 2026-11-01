@@ -1,73 +1,49 @@
-# React + TypeScript + Vite
+# Afri Cleans frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+React 19 and TypeScript marketing site for Afri Cleans, built with Vite. The Django API lives in `../backend`.
 
-Currently, two official plugins are available:
+## Routes
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Path selection is in `src/main.tsx` (`RootApp`). There is no React Router tree.
 
-## React Compiler
+| Path | Page |
+|------|------|
+| `/` | Home: hero, about, services, process, testimonials, quote form, FAQ |
+| `/pricing` | Pricing |
+| `/services` | Services |
+| `/cleaning-services-near-me` | Local SEO page |
+| `/google-maps-seo` | Maps SEO page |
+| `/brochure` | Brochure |
+| `/one-pager` | One-pager |
+| `/book` | Redirects to the home contact section (QR short link) |
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Home sections live in `src/sections/`. Shared chrome is in `src/components/` (`MarketingLayout`, navbar, footer). API calls are in `src/api/`.
 
-## Expanding the ESLint configuration
+## Directory
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+| Path | Role |
+|------|------|
+| `src/` | Application source |
+| `public/` | Static files copied by Vite |
+| `index.html` | Vite entry |
+| `vite.config.ts` | Vite config |
+| `Dockerfile`, `nginx.conf` | Container image and nginx config |
+| `deploy_frontend_cloudflare.sh` | Cloudflare deploy script |
+| `deploy_frontend_cloudflare.md` | Deploy notes for that script |
+| `.env.example` | Frontend environment template |
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+Logos and flyer art used as source files sit in `../assests/image/` (the folder name is spelt `assests`).
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## Scripts
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+From this directory:
+
+```bash
+npm install
+npm run dev
+npm run build
+npm run lint
+npm run preview
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+`npm run dev` prints the local URL. Full-stack setup, including the API, is in `../README.md`.

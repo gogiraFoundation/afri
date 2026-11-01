@@ -1,14 +1,20 @@
 # Afri Cleans - Professional Cleaning Services Website
 
-A modern, responsive website for Afri Cleans featuring a React+TypeScript frontend and Django REST API backend. The site includes a full booking system, service listings, and contact forms.
+Marketing site for Afri Cleans. The frontend is React and TypeScript (Vite). The backend is a Django REST API (`afri_cleans` project, `core` app) for services, booking requests, contact requests, promotions, VAT config, and blog posts.
 
-## Project Structure
+## Project structure
 
 ```
 .
-├── frontend/          # React + TypeScript + Vite application
-├── backend/           # Django REST API backend
-└── README.md          # This file
+├── frontend/                 # Vite app (see frontend/README.md)
+├── backend/                  # Django project: afri_cleans/, core/, manage.py
+├── assests/image/            # Source logos and flyer images (folder name is spelt assests)
+├── scripts/                  # afri helper, deploy-gcp.sh, security checklists
+├── docker-compose.yml        # Local stack
+├── cloudbuild.yaml           # Cloud Build
+├── DEPLOY.md                 # Deploy notes
+├── SECURITY.md               # Security policy
+└── SECURITY_CHECKS.md        # Security check list
 ```
 
 ## Prerequisites
